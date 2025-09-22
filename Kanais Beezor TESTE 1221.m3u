@@ -1,0 +1,21 @@
+#EXTM3U
+
+########## NOTÍCIAS ##########
+
+#EXTINF:-1 group-title="Notícias", Record News
+https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8
+
+#EXTINF:-1 group-title="Notícias", DW Português
+https://dwamdstream105.akamaized.net/hls/live/2015532/dwstream105/index.m3u8
+
+
+########## PORTUGAL ##########
+
+#EXTINF:-1 group-title="Portugal", RTP África
+https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
+
+
+########## BRASIL ##########
+
+#EXTINF:-1 group-title="Brasil", TV Brasil
+https://ebc-1-br.sambavideos.sambatech.com/liveevent/tvbrasil.smil/playlist.m3u8
